@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            background: linear-gradient(to right,#833ab4,#fd1d1d,#fcb045);
+
+        }
+        .container{
+            border: 1px solid rgb(153, 145, 145);
+            padding: 40px 30px 10px 30px;
+            background: white;
+            font-family: sans-serif;
+            color: gray;
+            border-radius: 2px ;
+            text-align: center;
+        }
+        .content{
+            padding: 10px 0;
+        }
+        #id1{
+            width: 200px;
+            margin-bottom: 50px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+        }
+        .form{
+            display: flex;
+            flex-direction: column;
+            row-gap: 14px;
+        }
+        .inputs{
+             display: flex;
+            flex-direction: column;
+            row-gap: 9px;
+
+        }
+        .content label{
+            display: flex;
+            align-items: center;
+            width: 270px;
+            height: 38px;
+            position: relative;
+            border: 1px solid gray;
+            background: white;
+            border-radius: 1px ;
+        }
+        .content label span{
+            position: absolute;
+            left: 8px;
+            font-size: 12px;
+
+        } 
+        .content input{
+            /* border: 0px; */
+            background: transparent;
+            font-size: 12px;
+            outline: none;
+            padding: 9px 8px 7px 8px;
+            width: 100%;
+
+        }
+        .content button{
+            background-color: rgb(72, 71, 158);
+            border: 0px;
+            padding: 7px 15px ;
+            border-radius: 9px;
+            color: white;
+            font-weight: 800;
+            font-size: 15px;
+        }
+        .forgot-buttons button{
+            background: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            column-gap: 8px;
+            border: 0;
+            font-size: 12px;
+            
+            color: rgb(36, 2, 2);
+
+        }
+        .forgot-buttons{
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            row-gap: 24px;
+            margin-top: 22px;
+        }
+        .forgot-buttons button img{
+            width: 18px;
+            margin: 0;
+        }
+        .forgot-buttons button span{
+           text-decoration: none;
+           font-size: 13px;
+           color: rgb(48, 48, 157);
+        }
+        .seperator{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 20px;
+            column-gap: 18px;
+            font-size: 14px;
+        }
+        .seperator span{
+            width: 100%;
+            height: 1px;
+            background: gray;
+            display: block;
+
+        }
+        .sign-up{
+            border: 1px solid rgb(219, 188, 188);
+            padding: 20px 60px;
+            margin-top: 16px;
+            font-family: sans-serif;
+            font-size: 14px;
+            border-radius: 2px;
+
+        }
+        .sign-up p a{
+            text-decoration: none;
+            color: rgb(74, 74, 238);
+            font-weight: 800;
+        }
+        .sign-up p a{
+            font-size: 13px;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+      <div class="container">
+        <div class="content">
+            <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIhWMfLG9JnWgvcG6OjtaG6Z0ZKFlxVC-fRw&s" alt=""> -->
+             <h1 id="id1">INSTAGRAM</h1>
+            <form action="#" class="form">
+            <div class="inputs">
+                <label for="">
+                    <input type="text" required="">
+                    <span>phone number, username, or email</span>
+                </label>
+                <label for="">
+                    <input type="password" required="">
+                    <span>Password</span>
+                </label>
+            </div>
+            <button>Log In</button>
+            </form>
+            <div class="seperator">
+                <span></span>
+                
+                <span>or</span>
+                <span></span>
+            </div>
+            <div class="forgot-buttons">
+                <button> 
+                    <img src="https://images.icon-icons.com/4048/PNG/512/facebook_logo_icon_257007.png" alt="">
+                    <span><a href="https://www.facebook.com/">Log in with facebook</a></span>
+                </button>
+                <button>Forgot password</button>
+            </div>
+        </div>
+      </div>
+      <div class="sign-up">
+        <p>Don't have an account ? <a href="">Sign Up</a></p>
+      </div>
+</body>
+</html>
